@@ -7144,3 +7144,5 @@ checked_at_utc,search,price,depart,arrive,stops,duration_min,airlines
 2026-11-29T01:18:44Z,outbound,305,21:53,10:44,1,295,United
 2026-11-29T01:18:44Z,return,244,19:53,22:26,0,153,United
 2026-11-29T01:18:44Z,return,289,17:39,20:12,0,153,United
+2026-11-29T02:17:27Z,return,244,19:53,22:26,0,153,United
+2026-11-29T02:17:27Z,return,289,17:39,20:12,0,153,United
