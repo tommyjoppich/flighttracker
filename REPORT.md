@@ -1,19 +1,17 @@
 # ✈️ United ORD ⇄ DFW price tracker
 
 **Trip:** Thu Feb 25 2027 ORD→DFW after 4 PM · Sun Feb 28 2027 DFW→ORD after 4 PM · 1 adult, economy (no Basic Economy)
-_Updated 2026-11-30 09:17 Chicago time · 1478 checks so far · all times Chicago_
-
-> ⚠️ The last 1 check(s) failed. Latest error: `no flights found; received error`
+_Updated 2026-11-30 10:17 Chicago time · 1479 checks so far · all times Chicago_
 
 ## Right now
 
-⚪ **WAIT** — 90% of past checks were cheaper; the low is $389.
+⚪ **WAIT** — 20% of past checks were cheaper; the low is $389.
 
 | | |
 |---|---|
-| **Cheapest way to book now** | **$506** as a round trip |
-| Round trip | $505 |
-| Two one-ways (out + back) | $506 |
+| **Cheapest way to book now** | **$452** as a round trip |
+| Round trip | $452 |
+| Two one-ways (out + back) | $453 |
 | All-time low | $389 on Wed Oct 21, 05 AM |
 | All-time high | $548 |
 | Average | $474 |
@@ -23,9 +21,9 @@ _Updated 2026-11-30 09:17 Chicago time · 1478 checks so far · all times Chicag
 
 | Search | Price | Flight | Cheapest nonstop |
 |---|---|---|---|
-| Thu ORD→DFW | $231 | 20:09→23:02 nonstop | $231 |
+| Thu ORD→DFW | $178 | 20:09→23:02 nonstop | $178 |
 | Sun DFW→ORD | $275 | 19:53→22:26 nonstop | $275 |
-| Round trip (outbound shown) | $505 | 20:09→23:02 nonstop | $505 |
+| Round trip (outbound shown) | $452 | 20:09→23:02 nonstop | $452 |
 
 ## Price history
 
@@ -49,7 +47,7 @@ Cheapest day so far: **Wednesday**, about **$15 below** that week's average.
 
 | Day | Avg price | vs. typical | Checks |
 |---|---|---|---|
-| Monday | $484 | +6 | 183 |
+| Monday | $484 | +6 | 184 |
 | Tuesday | $473 | -4 | 190 |
 | Wednesday | $462 | -15 | 188 |
 | Thursday | $465 | -9 | 199 |
@@ -61,7 +59,7 @@ Cheapest day so far: **Wednesday**, about **$15 below** that week's average.
 
 | Date | Low | High | Avg |
 |---|---|---|---|
-| Mon Nov 30 | $505 | $506 | $506 |
+| Mon Nov 30 | $452 | $506 | $497 |
 | Sun Nov 29 | $505 | $506 | $505 |
 | Sat Nov 28 | $457 | $458 | $457 |
 | Fri Nov 27 | $457 | $458 | $457 |
