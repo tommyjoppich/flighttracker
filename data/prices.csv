@@ -4418,3 +4418,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-11-30T11:17:23Z,2026-11-30 05:17,5,Monday,87,outbound,error,,,0,,no flights found; received error
 2026-11-30T11:17:23Z,2026-11-30 05:17,5,Monday,87,return,error,,,0,,no flights found; received error
 2026-11-30T11:17:23Z,2026-11-30 05:17,5,Monday,87,roundtrip,error,,,0,,no flights found; received error
+2026-11-30T11:38:27Z,2026-11-30 05:38,5,Monday,87,outbound,ok,231,231,3,20:09→23:02 nonstop,
+2026-11-30T11:38:27Z,2026-11-30 05:38,5,Monday,87,return,error,,,0,,no flights found; received error
+2026-11-30T11:38:27Z,2026-11-30 05:38,5,Monday,87,roundtrip,error,,,0,,no flights found; received error
