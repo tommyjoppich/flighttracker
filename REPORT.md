@@ -1,29 +1,29 @@
 # ✈️ United ORD ⇄ DFW price tracker
 
 **Trip:** Thu Feb 25 2027 ORD→DFW after 4 PM · Sun Feb 28 2027 DFW→ORD after 4 PM · 1 adult, economy (no Basic Economy)
-_Updated 2026-12-03 23:17 Chicago time · 1567 checks so far · all times Chicago_
+_Updated 2026-12-04 00:17 Chicago time · 1568 checks so far · all times Chicago_
 
 ## Right now
 
-⚪ **WAIT** — 21% of past checks were cheaper; the low is $389.
+⚪ **WAIT** — 27% of past checks were cheaper; the low is $389.
 
 | | |
 |---|---|
-| **Cheapest way to book now** | **$441** as a round trip |
-| Round trip | $441 |
-| Two one-ways (out + back) | $442 |
+| **Cheapest way to book now** | **$457** as a round trip |
+| Round trip | $457 |
+| Two one-ways (out + back) | $458 |
 | All-time low | $389 on Wed Oct 21, 05 AM |
 | All-time high | $548 |
 | Average | $471 |
-| Days until departure | 84 |
+| Days until departure | 83 |
 
 **Cheapest flights right now**
 
 | Search | Price | Flight | Cheapest nonstop |
 |---|---|---|---|
 | Thu ORD→DFW | $214 | 20:09→23:02 nonstop | $214 |
-| Sun DFW→ORD | $228 | 19:53→22:26 nonstop | $228 |
-| Round trip (outbound shown) | $441 | 20:09→23:02 nonstop | $441 |
+| Sun DFW→ORD | $244 | 19:53→22:26 nonstop | $244 |
+| Round trip (outbound shown) | $457 | 20:09→23:02 nonstop | $457 |
 
 ## Price history
 
@@ -47,11 +47,11 @@ Cheapest day so far: **Wednesday**, about **$15 below** that week's average.
 
 | Day | Avg price | vs. typical | Checks |
 |---|---|---|---|
-| Monday | $479 | +8 | 198 |
+| Monday | $479 | +7 | 198 |
 | Tuesday | $465 | -5 | 214 |
 | Wednesday | $456 | -15 | 211 |
 | Thursday | $462 | -6 | 222 |
-| Friday | $470 | -2 | 217 |
+| Friday | $470 | -2 | 218 |
 | Saturday | $480 | +7 | 217 |
 | Sunday | $486 | +14 | 217 |
 
@@ -59,6 +59,7 @@ Cheapest day so far: **Wednesday**, about **$15 below** that week's average.
 
 | Date | Low | High | Avg |
 |---|---|---|---|
+| Fri Dec 04 | $457 | $457 | $457 |
 | Thu Dec 03 | $405 | $441 | $436 |
 | Wed Dec 02 | $405 | $406 | $405 |
 | Tue Dec 01 | $405 | $405 | $405 |
@@ -72,6 +73,5 @@ Cheapest day so far: **Wednesday**, about **$15 below** that week's average.
 | Mon Nov 23 | $488 | $489 | $488 |
 | Sun Nov 22 | $488 | $489 | $488 |
 | Sat Nov 21 | $488 | $489 | $488 |
-| Fri Nov 20 | $488 | $489 | $488 |
 
 _Raw data: `data/prices.csv` (one row per search per hour) and `data/options.csv` (every United flight seen)._
