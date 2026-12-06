@@ -4880,3 +4880,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-06T10:17:20Z,2026-12-06 04:17,4,Sunday,81,outbound,error,,,0,,'NoneType' object has no attribute 'text'
 2026-12-06T10:17:20Z,2026-12-06 04:17,4,Sunday,81,return,error,,,0,,no flights found; received error
 2026-12-06T10:17:20Z,2026-12-06 04:17,4,Sunday,81,roundtrip,error,,,0,,no flights found; received error
+2026-12-06T11:17:18Z,2026-12-06 05:17,5,Sunday,81,outbound,ok,214,214,2,20:09→23:02 nonstop,
+2026-12-06T11:17:18Z,2026-12-06 05:17,5,Sunday,81,return,ok,244,244,2,19:53→22:26 nonstop,
+2026-12-06T11:17:18Z,2026-12-06 05:17,5,Sunday,81,roundtrip,error,,,0,,no flights found; received error
