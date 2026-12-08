@@ -5060,3 +5060,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-08T18:17:27Z,2026-12-08 12:17,12,Tuesday,79,outbound,ok,214,214,2,20:09→23:02 nonstop,
 2026-12-08T18:17:27Z,2026-12-08 12:17,12,Tuesday,79,return,ok,244,244,2,19:53→22:26 nonstop,
 2026-12-08T18:17:27Z,2026-12-08 12:17,12,Tuesday,79,roundtrip,ok,457,457,1,20:09→23:02 nonstop,
+2026-12-08T19:17:24Z,2026-12-08 13:17,13,Tuesday,79,outbound,ok,214,214,2,20:09→23:02 nonstop,
+2026-12-08T19:17:24Z,2026-12-08 13:17,13,Tuesday,79,return,ok,244,244,2,19:53→22:26 nonstop,
+2026-12-08T19:17:24Z,2026-12-08 13:17,13,Tuesday,79,roundtrip,ok,457,457,1,20:09→23:02 nonstop,
