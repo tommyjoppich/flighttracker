@@ -5285,3 +5285,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-11T16:17:35Z,2026-12-11 10:17,10,Friday,76,outbound,ok,194,194,3,20:09→23:02 nonstop,
 2026-12-11T16:17:35Z,2026-12-11 10:17,10,Friday,76,return,ok,244,244,2,19:53→22:26 nonstop,
 2026-12-11T16:17:35Z,2026-12-11 10:17,10,Friday,76,roundtrip,ok,437,437,1,20:09→23:02 nonstop,
+2026-12-11T17:17:27Z,2026-12-11 11:17,11,Friday,76,outbound,error,,,0,,no flights found; received error
+2026-12-11T17:17:27Z,2026-12-11 11:17,11,Friday,76,return,ok,244,244,2,19:53→22:26 nonstop,
+2026-12-11T17:17:27Z,2026-12-11 11:17,11,Friday,76,roundtrip,ok,437,437,1,20:09→23:02 nonstop,
