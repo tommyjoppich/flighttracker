@@ -5471,3 +5471,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-14T02:17:21Z,2026-12-13 20:17,20,Sunday,74,outbound,ok,212,212,2,20:09→23:02 nonstop,
 2026-12-14T02:17:21Z,2026-12-13 20:17,20,Sunday,74,return,ok,244,244,2,19:53→22:26 nonstop,
 2026-12-14T02:17:21Z,2026-12-13 20:17,20,Sunday,74,roundtrip,error,,,0,,'NoneType' object has no attribute 'text'
+2026-12-14T03:17:20Z,2026-12-13 21:17,21,Sunday,74,outbound,ok,212,212,2,20:09→23:02 nonstop,
+2026-12-14T03:17:20Z,2026-12-13 21:17,21,Sunday,74,return,ok,244,244,2,19:53→22:26 nonstop,
+2026-12-14T03:17:20Z,2026-12-13 21:17,21,Sunday,74,roundtrip,ok,456,456,1,20:09→23:02 nonstop,
