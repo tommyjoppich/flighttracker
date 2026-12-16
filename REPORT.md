@@ -1,7 +1,7 @@
 # ✈️ United ORD ⇄ DFW price tracker
 
 **Trip:** Thu Feb 25 2027 ORD→DFW after 4 PM · Sun Feb 28 2027 DFW→ORD after 4 PM · 1 adult, economy (no Basic Economy)
-_Updated 2026-12-16 06:17 Chicago time · 1885 checks so far · all times Chicago_
+_Updated 2026-12-16 06:29 Chicago time · 1886 checks so far · all times Chicago_
 
 ## Right now
 
@@ -49,7 +49,7 @@ Cheapest day so far: **Wednesday**, about **$14 below** that week's average.
 |---|---|---|---|
 | Monday | $475 | +5 | 240 |
 | Tuesday | $464 | -5 | 262 |
-| Wednesday | $456 | -14 | 239 |
+| Wednesday | $456 | -14 | 240 |
 | Thursday | $462 | -7 | 247 |
 | Friday | $467 | -0 | 265 |
 | Saturday | $474 | +6 | 263 |
@@ -59,7 +59,7 @@ Cheapest day so far: **Wednesday**, about **$14 below** that week's average.
 
 | Date | Low | High | Avg |
 |---|---|---|---|
-| Wed Dec 16 | $438 | $457 | $453 |
+| Wed Dec 16 | $438 | $457 | $454 |
 | Tue Dec 15 | $457 | $458 | $457 |
 | Mon Dec 14 | $454 | $458 | $457 |
 | Sun Dec 13 | $450 | $456 | $454 |
