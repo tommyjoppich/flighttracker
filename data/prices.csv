@@ -5978,3 +5978,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-20T07:17:27Z,2026-12-20 01:17,1,Sunday,67,outbound,error,,,0,,list index out of range
 2026-12-20T07:17:27Z,2026-12-20 01:17,1,Sunday,67,return,error,,,0,,list index out of range
 2026-12-20T07:17:27Z,2026-12-20 01:17,1,Sunday,67,roundtrip,error,,,0,,list index out of range
+2026-12-20T08:17:28Z,2026-12-20 02:17,2,Sunday,67,outbound,error,,,0,,'NoneType' object has no attribute 'text'
+2026-12-20T08:17:28Z,2026-12-20 02:17,2,Sunday,67,return,error,,,0,,list index out of range
+2026-12-20T08:17:28Z,2026-12-20 02:17,2,Sunday,67,roundtrip,error,,,0,,'NoneType' object has no attribute 'text'
