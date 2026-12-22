@@ -6149,3 +6149,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-22T08:56:45Z,2026-12-22 02:56,2,Tuesday,65,outbound,error,,,0,,no flights found; received error
 2026-12-22T08:56:45Z,2026-12-22 02:56,2,Tuesday,65,return,error,,,0,,'NoneType' object has no attribute 'text'
 2026-12-22T08:56:45Z,2026-12-22 02:56,2,Tuesday,65,roundtrip,error,,,0,,list index out of range
+2026-12-22T09:17:29Z,2026-12-22 03:17,3,Tuesday,65,outbound,error,,,0,,list index out of range
+2026-12-22T09:17:29Z,2026-12-22 03:17,3,Tuesday,65,return,error,,,0,,'NoneType' object has no attribute 'text'
+2026-12-22T09:17:29Z,2026-12-22 03:17,3,Tuesday,65,roundtrip,error,,,0,,list index out of range
