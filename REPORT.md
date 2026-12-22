@@ -1,9 +1,7 @@
 # ✈️ United ORD ⇄ DFW price tracker
 
 **Trip:** Thu Feb 25 2027 ORD→DFW after 4 PM · Sun Feb 28 2027 DFW→ORD after 4 PM · 1 adult, economy (no Basic Economy)
-_Updated 2026-12-21 23:17 Chicago time · 2046 checks so far · all times Chicago_
-
-> ⚠️ The last 10 check(s) failed. Latest error: `list index out of range`
+_Updated 2026-12-22 00:17 Chicago time · 2047 checks so far · all times Chicago_
 
 ## Right now
 
@@ -17,7 +15,7 @@ _Updated 2026-12-21 23:17 Chicago time · 2046 checks so far · all times Chicag
 | All-time low | $389 on Wed Oct 21, 05 AM |
 | All-time high | $548 |
 | Average | $468 |
-| Days until departure | 66 |
+| Days until departure | 65 |
 
 **Cheapest flights right now**
 
