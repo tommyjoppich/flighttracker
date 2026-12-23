@@ -6260,3 +6260,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-23T17:17:29Z,2026-12-23 11:17,11,Wednesday,64,outbound,error,,,0,,list index out of range
 2026-12-23T17:17:29Z,2026-12-23 11:17,11,Wednesday,64,return,error,,,0,,list index out of range
 2026-12-23T17:17:29Z,2026-12-23 11:17,11,Wednesday,64,roundtrip,error,,,0,,list index out of range
+2026-12-23T19:17:25Z,2026-12-23 13:17,13,Wednesday,64,outbound,error,,,0,,list index out of range
+2026-12-23T19:17:25Z,2026-12-23 13:17,13,Wednesday,64,return,error,,,0,,list index out of range
+2026-12-23T19:17:25Z,2026-12-23 13:17,13,Wednesday,64,roundtrip,error,,,0,,list index out of range
