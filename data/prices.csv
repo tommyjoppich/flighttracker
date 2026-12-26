@@ -6518,3 +6518,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-26T20:55:45Z,2026-12-26 14:55,14,Saturday,61,outbound,error,,,0,,'NoneType' object has no attribute 'text'
 2026-12-26T20:55:45Z,2026-12-26 14:55,14,Saturday,61,return,ok,244,244,2,19:53→22:26 nonstop,
 2026-12-26T20:55:45Z,2026-12-26 14:55,14,Saturday,61,roundtrip,error,,,0,,list index out of range
+2026-12-26T21:17:28Z,2026-12-26 15:17,15,Saturday,61,outbound,error,,,0,,list index out of range
+2026-12-26T21:17:28Z,2026-12-26 15:17,15,Saturday,61,return,error,,,0,,list index out of range
+2026-12-26T21:17:28Z,2026-12-26 15:17,15,Saturday,61,roundtrip,error,,,0,,list index out of range
