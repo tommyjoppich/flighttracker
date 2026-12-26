@@ -1,9 +1,9 @@
 # ✈️ United ORD ⇄ DFW price tracker
 
 **Trip:** Thu Feb 25 2027 ORD→DFW after 4 PM · Sun Feb 28 2027 DFW→ORD after 4 PM · 1 adult, economy (no Basic Economy)
-_Updated 2026-12-25 22:17 Chicago time · 2154 checks so far · all times Chicago_
+_Updated 2026-12-25 23:17 Chicago time · 2155 checks so far · all times Chicago_
 
-> ⚠️ The last 36 check(s) failed. Latest error: `'NoneType' object has no attribute 'text'`
+> ⚠️ The last 37 check(s) failed. Latest error: `list index out of range`
 
 ## Right now
 
