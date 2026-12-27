@@ -6536,3 +6536,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-27T01:17:25Z,2026-12-26 19:17,19,Saturday,61,outbound,ok,194,194,2,20:09→23:02 nonstop,
 2026-12-27T01:17:25Z,2026-12-26 19:17,19,Saturday,61,return,error,,,0,,list index out of range
 2026-12-27T01:17:25Z,2026-12-26 19:17,19,Saturday,61,roundtrip,ok,437,437,1,20:09→23:02 nonstop,
+2026-12-27T02:17:28Z,2026-12-26 20:17,20,Saturday,61,outbound,error,,,0,,list index out of range
+2026-12-27T02:17:28Z,2026-12-26 20:17,20,Saturday,61,return,error,,,0,,list index out of range
+2026-12-27T02:17:28Z,2026-12-26 20:17,20,Saturday,61,roundtrip,error,,,0,,list index out of range
