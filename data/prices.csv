@@ -6719,3 +6719,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2026-12-29T08:17:27Z,2026-12-29 02:17,2,Tuesday,58,outbound,error,,,0,,no flights found; received error
 2026-12-29T08:17:27Z,2026-12-29 02:17,2,Tuesday,58,return,error,,,0,,list index out of range
 2026-12-29T08:17:27Z,2026-12-29 02:17,2,Tuesday,58,roundtrip,error,,,0,,list index out of range
+2026-12-29T10:17:31Z,2026-12-29 04:17,4,Tuesday,58,outbound,error,,,0,,list index out of range
+2026-12-29T10:17:31Z,2026-12-29 04:17,4,Tuesday,58,return,error,,,0,,list index out of range
+2026-12-29T10:17:31Z,2026-12-29 04:17,4,Tuesday,58,roundtrip,error,,,0,,list index out of range
