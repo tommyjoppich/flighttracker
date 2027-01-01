@@ -6947,3 +6947,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2027-01-01T03:17:18Z,2026-12-31 21:17,21,Thursday,56,outbound,error,,,0,,list index out of range
 2027-01-01T03:17:18Z,2026-12-31 21:17,21,Thursday,56,return,error,,,0,,list index out of range
 2027-01-01T03:17:18Z,2026-12-31 21:17,21,Thursday,56,roundtrip,error,,,0,,list index out of range
+2027-01-01T04:17:25Z,2026-12-31 22:17,22,Thursday,56,outbound,error,,,0,,list index out of range
+2027-01-01T04:17:25Z,2026-12-31 22:17,22,Thursday,56,return,error,,,0,,no flights found; received error
+2027-01-01T04:17:25Z,2026-12-31 22:17,22,Thursday,56,roundtrip,ok,437,437,1,20:09→23:02 nonstop,
