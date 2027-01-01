@@ -6995,3 +6995,6 @@ checked_at_utc,checked_at_local,local_hour,local_weekday,days_to_departure,searc
 2027-01-01T17:27:34Z,2027-01-01 11:27,11,Friday,55,outbound,error,,,0,,list index out of range
 2027-01-01T17:27:34Z,2027-01-01 11:27,11,Friday,55,return,error,,,0,,list index out of range
 2027-01-01T17:27:34Z,2027-01-01 11:27,11,Friday,55,roundtrip,error,,,0,,list index out of range
+2027-01-01T18:17:24Z,2027-01-01 12:17,12,Friday,55,outbound,error,,,0,,list index out of range
+2027-01-01T18:17:24Z,2027-01-01 12:17,12,Friday,55,return,error,,,0,,list index out of range
+2027-01-01T18:17:24Z,2027-01-01 12:17,12,Friday,55,roundtrip,error,,,0,,'NoneType' object has no attribute 'text'
