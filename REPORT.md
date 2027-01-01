@@ -1,18 +1,16 @@
 # ✈️ United ORD ⇄ DFW price tracker
 
 **Trip:** Thu Feb 25 2027 ORD→DFW after 4 PM · Sun Feb 28 2027 DFW→ORD after 4 PM · 1 adult, economy (no Basic Economy)
-_Updated 2027-01-01 05:17 Chicago time · 2325 checks so far · all times Chicago_
-
-> ⚠️ The last 8 check(s) failed. Latest error: `list index out of range`
+_Updated 2027-01-01 06:17 Chicago time · 2326 checks so far · all times Chicago_
 
 ## Right now
 
-⚪ **WAIT** — 17% of past checks were cheaper; the low is $389.
+⚪ **WAIT** — 21% of past checks were cheaper; the low is $389.
 
 | | |
 |---|---|
-| **Cheapest way to book now** | **$437** as a round trip |
-| Round trip | $437 |
+| **Cheapest way to book now** | **$438** as a round trip |
+| Round trip | $438 |
 | Two one-ways (out + back) | $438 |
 | All-time low | $389 on Wed Oct 21, 05 AM |
 | All-time high | $548 |
@@ -25,7 +23,7 @@ _Updated 2027-01-01 05:17 Chicago time · 2325 checks so far · all times Chicag
 |---|---|---|---|
 | Thu ORD→DFW | $194 | 20:09→23:02 nonstop | $194 |
 | Sun DFW→ORD | $244 | 19:53→22:26 nonstop | $244 |
-| Round trip (outbound shown) | $437 | 20:09→23:02 nonstop | $437 |
+| Round trip (outbound shown) | $438 | 20:09→23:02 nonstop | $438 |
 
 ## Price history
 
@@ -53,7 +51,7 @@ Cheapest day so far: **Wednesday**, about **$14 below** that week's average.
 | Tuesday | $463 | -5 | 266 |
 | Wednesday | $455 | -14 | 244 |
 | Thursday | $461 | -7 | 254 |
-| Friday | $466 | -1 | 269 |
+| Friday | $466 | -1 | 270 |
 | Saturday | $473 | +6 | 267 |
 | Sunday | $480 | +13 | 270 |
 
@@ -61,6 +59,7 @@ Cheapest day so far: **Wednesday**, about **$14 below** that week's average.
 
 | Date | Low | High | Avg |
 |---|---|---|---|
+| Fri Jan 01 | $438 | $438 | $438 |
 | Thu Dec 31 | $437 | $437 | $437 |
 | Tue Dec 29 | $437 | $437 | $437 |
 | Mon Dec 28 | $437 | $437 | $437 |
@@ -74,6 +73,5 @@ Cheapest day so far: **Wednesday**, about **$14 below** that week's average.
 | Fri Dec 18 | $437 | $437 | $437 |
 | Thu Dec 17 | $437 | $437 | $437 |
 | Wed Dec 16 | $437 | $457 | $450 |
-| Tue Dec 15 | $457 | $458 | $457 |
 
 _Raw data: `data/prices.csv` (one row per search per hour) and `data/options.csv` (every United flight seen)._
